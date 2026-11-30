@@ -1,0 +1,13 @@
+# Credenciales y configuración sensible
+config/conexion.php
+*.env
+
+# Archivos temporales y del sistema operativo
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Dependencias o carpetas locales si llegaras a tener
+vendor/
+node_modules/
